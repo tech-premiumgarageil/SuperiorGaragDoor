@@ -24,9 +24,9 @@ The project is open in VS Code and runs locally. It uses the `main` branch and t
 
 The site includes the homepage, service and area indexes, 17 city pages, and About, Contact, and Reviews. The service directory combines the seven BestPro service pages with Superior’s installation and commercial offerings. Six earlier service URLs remain available for a total of 15 individual service pages.
 
-Service pages have individual photos, information, FAQs, related services, and a form that selects the current service. City pages list their ZIP codes and available services. Sitemap, robots, Markdown versions, and a read-only JSON API expose the site's public content.
+Service pages have individual photos, information, FAQs, and related services. City pages list their ZIP codes and available services. Sitemap, robots, Markdown versions, and a read-only JSON API expose the site's public content.
 
-Forms use native controls, client/server validation, pending state and clear feedback. They POST to `/api/service-request`. An optional server-only `SERVICE_REQUEST_WEBHOOK_URL` forwards validated request JSON to an HTTPS destination. With that setting blank, valid requests receive HTTP 503 and explicitly report that nothing was sent. The application does not store or log submitted personal information. Live delivery to an actual business destination remains untested.
+The homepage, Contact page, service pages, and individual city pages share Superior’s CRM appointment form. The CRM handles submissions, and its sitewide tracking associates leads with their first recorded source, campaign, and landing page.
 
 Public business settings come from the environment and require a restart or rebuild. Set `NEXT_PUBLIC_REVIEWS_URL` to link the Reviews page to Superior’s verified reviews. Service availability, rates, and terms are confirmed by Superior.
 

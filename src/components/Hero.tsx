@@ -45,7 +45,7 @@ export function Hero() {
             </div>
           </div>
           <div className="animate-rise-delay text-sm md:col-span-5">
-            <BookingEmbed compact />
+            <BookingEmbed />
           </div>
         </div>
       </div>

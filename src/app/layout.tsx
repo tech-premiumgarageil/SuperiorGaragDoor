@@ -4,6 +4,7 @@ import { Footer } from "@/components/footer";
 import { StickyCallBar } from "@/components/StickyCallBar";
 import { JsonLd } from "@/components/JsonLd";
 import { areas } from "@/data/areas";
+import { bookingEmbedScript } from "@/lib/booking-embed";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -57,6 +58,9 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" data-scroll-behavior="smooth">
+      <head>
+        <script src={bookingEmbedScript} defer />
+      </head>
       <body className="flex min-h-screen flex-col bg-white text-ink-700">
         <Header />
         <main id="main-content" className="flex-1" tabIndex={-1}>

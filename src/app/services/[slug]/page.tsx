@@ -208,7 +208,7 @@ export default async function ServicePage({
           <aside className="order-first md:order-none md:col-span-5">
             <div className="md:sticky md:top-28">
               <div className="rounded-[2rem] bg-ink-900 p-1">
-                <BookingEmbed serviceSlug={service.slug} />
+                <BookingEmbed />
               </div>
             </div>
           </aside>
