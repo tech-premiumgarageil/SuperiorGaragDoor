@@ -33,7 +33,7 @@ See `DESIGN.md` for the implemented visual system and `PRODUCT.md` for product s
 
 ## Contact and request setup
 
-Set Superior’s public contact details in `.env.local` with `NEXT_PUBLIC_PHONE_NUMBER`, `NEXT_PUBLIC_EMAIL_ADDRESS`, `NEXT_PUBLIC_STREET_ADDRESS`, `NEXT_PUBLIC_OFFICE_ZIP_CODE`, and `NEXT_PUBLIC_BUSINESS_HOURS`. The Highland Park office is described as **future**. Set `NEXT_PUBLIC_REVIEWS_URL` to Superior’s reviews profile and check `NEXT_PUBLIC_SITE_URL` against the production URL. Public `NEXT_PUBLIC_` values require a development-server restart or a production rebuild.
+Set Superior’s public contact details in `.env.local` with `NEXT_PUBLIC_EMAIL_ADDRESS`, `NEXT_PUBLIC_STREET_ADDRESS`, `NEXT_PUBLIC_OFFICE_ZIP_CODE`, and `NEXT_PUBLIC_BUSINESS_HOURS`. The Highland Park office is described as **future**. Set `NEXT_PUBLIC_REVIEWS_URL` to Superior’s reviews profile and check `NEXT_PUBLIC_SITE_URL` against the production URL. Public `NEXT_PUBLIC_` values require a development-server restart or a production rebuild.
 
 The homepage, Contact page, service pages, and individual city pages embed Superior’s CRM appointment form. Manage fields and delivery in the CRM. The root layout loads the CRM’s first-touch attribution script on every page, so it can capture a visitor’s source, campaign, and landing page before they open the form.
 
